@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="horizon_options">
+        <item>Curto prazo (até 1 ano)</item>
+        <item>Médio prazo (de 1 a 5 anos)</item>
+        <item>Longo prazo (acima de 5 anos)</item>
+    </string-array>
+</resources>

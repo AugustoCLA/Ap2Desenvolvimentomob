@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">AppAp2</string>
+    <string name="content_description_investment_image">Ilustração de investimentos</string>
+    <string name="welcome_title">Bem-vindo ao seu guia de investimentos</string>
+    <string name="welcome_subtitle">Descubra seu perfil respondendo algumas perguntas rápidas.</string>
+    <string name="welcome_button">Começar</string>
+    <string name="welcome_brand">PerfilInvest</string>
+
+    <string name="personal_info_title">Seus dados</string>
+    <string name="personal_info_subtitle">Conte seu nome, idade e horizonte de investimento.</string>
+    <string name="personal_info_hint_name">Nome completo</string>
+    <string name="personal_info_hint_age">Idade</string>
+    <string name="personal_info_horizon_label">Horizonte de investimento</string>
+    <string name="personal_info_button">Ir para perguntas</string>
+
+    <string name="validation_name_required">Digite seu nome para continuar.</string>
+    <string name="validation_age_required">Informe sua idade.</string>
+    <string name="validation_age_number">Digite uma idade válida.</string>
+    <string name="validation_select_risk">Escolha sua tolerância a risco.</string>
+
+    <string name="quiz_title">Perguntas para entender seu perfil</string>
+    <string name="quiz_button_summary">Ver resumo</string>
+    <string name="quiz_risk_question">Quanta oscilação você aceita?</string>
+    <string name="risk_low">Baixa, prefiro segurança.</string>
+    <string name="risk_medium">Média, posso ver o dinheiro subir e descer um pouco.</string>
+    <string name="risk_high">Alta, estou em busca de retorno.</string>
+    <string name="quiz_investments_question">Onde você já investe?</string>
+    <string name="investment_fixed_income">Renda fixa / Tesouro</string>
+    <string name="investment_funds">Fundos de investimento</string>
+    <string name="investment_stocks">Ações / ETFs</string>
+    <string name="investment_crypto">Criptomoedas</string>
+    <string name="quiz_emergency_question">Você tem reserva de emergência?</string>
+    <string name="quiz_emergency_switch">Tenho uma reserva montada</string>
+
+    <string name="summary_title">Confirme suas respostas</string>
+    <string name="summary_subtitle">Veja se está tudo certo antes de calcular o perfil.</string>
+    <string name="summary_name">Nome: %1$s</string>
+    <string name="summary_age">Idade: %1$d anos</string>
+    <string name="summary_horizon">Horizonte: %1$s</string>
+    <string name="summary_risk">Tolerância a risco: %1$s</string>
+    <string name="summary_investments">Investimentos atuais: %1$s</string>
+    <string name="summary_emergency_yes">Reserva de emergência: Sim</string>
+    <string name="summary_emergency_no">Reserva de emergência: Ainda não</string>
+    <string name="summary_no_investments">Nenhum investimento informado</string>
+    <string name="summary_button">Calcular perfil</string>
+
+    <string name="result_title">Resultado</string>
+    <string name="result_share_button">Compartilhar perfil</string>
+    <string name="profile_conservative_title">Seu perfil é CONSERVADOR</string>
+    <string name="profile_conservative_description">Você valoriza segurança, prefere previsibilidade e prioriza ter reserva antes de buscar retornos maiores.</string>
+    <string name="profile_moderate_title">Seu perfil é MODERADO</string>
+    <string name="profile_moderate_description">Você aceita oscilações moderadas em troca de ganhos melhores e equilibra segurança e crescimento.</string>
+    <string name="profile_aggressive_title">Seu perfil é ARROJADO</string>
+    <string name="profile_aggressive_description">Você busca crescimento acelerado, já investe em produtos voláteis e entende os riscos.</string>
+
+    <string name="share_message">%1$s descobriu que o perfil de investidor é %2$s (horizonte: %3$s). E o seu?</string>
+    <string name="share_fallback_message">Descobri meu perfil de investidor com este app!</string>
+    <string name="share_chooser_title">Compartilhar usando</string>
+</resources>

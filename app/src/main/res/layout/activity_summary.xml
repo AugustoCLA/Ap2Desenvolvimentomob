@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/summaryRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/xp_black"
+    android:padding="24dp"
+    tools:context=".SummaryActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/xp_dark_gray"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textSummaryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/summary_title"
+            android:textColor="@color/xp_white"
+            android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall" />
+
+        <TextView
+            android:id="@+id/textSummaryInstructions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/summary_subtitle"
+            android:textColor="@color/xp_medium_gray"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium" />
+
+        <TextView
+            android:id="@+id/textSummaryName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/xp_white"
+            tools:text="Nome: João" />
+
+        <TextView
+            android:id="@+id/textSummaryAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            tools:text="Idade: 25" />
+
+        <TextView
+            android:id="@+id/textSummaryHorizon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            tools:text="Horizonte: Longo" />
+
+        <TextView
+            android:id="@+id/textSummaryRisk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            tools:text="Risco: Alto" />
+
+        <TextView
+            android:id="@+id/textSummaryInvestments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            tools:text="Investimentos: Ações, Cripto" />
+
+        <TextView
+            android:id="@+id/textSummaryEmergency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            tools:text="Reserva: Sim" />
+
+        <Button
+            android:id="@+id/buttonCalculateProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/xp_yellow"
+            android:text="@string/summary_button"
+            android:textColor="@color/xp_black" />
+    </LinearLayout>
+</ScrollView>

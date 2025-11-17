@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    tools:context=".QuizFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textRiskQuestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/quiz_risk_question"
+            android:textColor="@color/xp_white"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
+
+        <RadioGroup
+            android:id="@+id/riskRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/radioRiskLow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/xp_yellow"
+                android:textColor="@color/xp_white"
+                android:text="@string/risk_low" />
+
+            <RadioButton
+                android:id="@+id/radioRiskMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/xp_yellow"
+                android:textColor="@color/xp_white"
+                android:text="@string/risk_medium" />
+
+            <RadioButton
+                android:id="@+id/radioRiskHigh"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/xp_yellow"
+                android:textColor="@color/xp_white"
+                android:text="@string/risk_high" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/textInvestmentsQuestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/quiz_investments_question"
+            android:textColor="@color/xp_white"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
+
+        <CheckBox
+            android:id="@+id/checkboxFixedIncome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/xp_yellow"
+            android:textColor="@color/xp_white"
+            android:text="@string/investment_fixed_income" />
+
+        <CheckBox
+            android:id="@+id/checkboxFunds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/xp_yellow"
+            android:textColor="@color/xp_white"
+            android:text="@string/investment_funds" />
+
+        <CheckBox
+            android:id="@+id/checkboxStocks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/xp_yellow"
+            android:textColor="@color/xp_white"
+            android:text="@string/investment_stocks" />
+
+        <CheckBox
+            android:id="@+id/checkboxCrypto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/xp_yellow"
+            android:textColor="@color/xp_white"
+            android:text="@string/investment_crypto" />
+
+        <TextView
+            android:id="@+id/textEmergencyQuestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/quiz_emergency_question"
+            android:textColor="@color/xp_white"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchEmergencyFund"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/xp_white"
+            android:text="@string/quiz_emergency_switch"
+            app:thumbTint="@color/xp_yellow"
+            app:trackTint="@color/xp_medium_gray" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xp_black">#000000</color>
+    <color name="xp_yellow">#FEC601</color>
+    <color name="xp_dark_yellow">#D4A017</color>
+    <color name="xp_dark_gray">#333333</color>
+    <color name="xp_medium_gray">#666666</color>
+    <color name="xp_light_gray">#E0E0E0</color>
+    <color name="xp_white">#FFFFFF</color>
+</resources>
